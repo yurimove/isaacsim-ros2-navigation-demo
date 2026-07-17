@@ -99,7 +99,7 @@ The Nova Carter robot successfully:
 
 🎥 **Watch the demo here:**
 
-[![Navigation Demo](https://img.youtube.com/vi/j2UMK8u56Jo/maxresdefault.jpg)](https://youtu.be/j2UMK8u56Jo)
+[![Isaac Sim ROS2 Navigation Demo](https://img.youtube.com/vi/j2UMK8u56Jo/maxresdefault.jpg)](https://youtu.be/j2UMK8u56Jo)
 
 ---
 
