@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# ROS 2
+build/
+install/
+log/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/

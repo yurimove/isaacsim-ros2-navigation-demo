@@ -1,26 +1,63 @@
 # Isaac Sim ↔ ROS 2 Navigation Demo
 
-## Objective
+This repository documents my internship task demonstrating the integration of **NVIDIA Isaac Sim** with **ROS 2 Jazzy** using the **Nova Carter** robot and the **Navigation2 (Nav2)** stack.
 
-Set up bidirectional communication between NVIDIA Isaac Sim and ROS 2, then control the Nova Carter robot using the ROS 2 Navigation Stack (Nav2).
+---
 
-## Environment
+# Objective
+
+The objective of this task was to establish bidirectional communication between Isaac Sim and ROS 2, allowing the Nova Carter robot to autonomously navigate a warehouse environment using Nav2.
+
+---
+
+# Environment
 
 - Ubuntu 24.04
 - ROS 2 Jazzy
 - NVIDIA Isaac Sim 5.1
 - Nova Carter Warehouse Scenario
 
-## Features Demonstrated
+---
 
-- Launch Isaac Sim with the Nova Carter warehouse.
-- Connect Isaac Sim with ROS 2.
-- Launch the Navigation2 stack.
-- Visualize the robot in RViz.
-- Send navigation goals using Nav2 Goal.
-- Autonomous path planning and navigation.
+# Technologies
 
-## Commands Used
+- ROS 2
+- NVIDIA Isaac Sim
+- Navigation2 (Nav2)
+- RViz2
+- AMCL
+- LiDAR
+- ROS 2 Bridge
+
+---
+
+# System Architecture
+
+```
+Isaac Sim
+     │
+ROS 2 Bridge
+     │
+Navigation2 (Nav2)
+     │
+RViz2
+     │
+Navigation Goal
+     │
+Planner
+     │
+/cmd_vel
+     │
+Nova Carter
+     │
+LiDAR / TF / Odometry
+     │
+ROS 2 Topics
+```
+
+---
+
+# Launch Commands
 
 ```bash
 cd ~/IsaacSim-ros_workspaces/jazzy_ws
@@ -32,6 +69,42 @@ source install/setup.bash
 ros2 launch carter_navigation carter_navigation.launch.py
 ```
 
-## Demo
+---
 
-The attached video demonstrates the complete workflow, including launching the navigation stack, visualizing the robot in RViz, and autonomous navigation to user-defined goals.
+# Features Demonstrated
+
+- ROS 2 Bridge communication
+- Navigation2 (Nav2)
+- AMCL localization
+- Path planning
+- Autonomous navigation
+- Obstacle avoidance
+- RViz visualization
+
+---
+
+# Results
+
+The Nova Carter robot successfully:
+
+- Connected with ROS 2.
+- Received navigation goals.
+- Planned collision-free paths.
+- Avoided obstacles using costmaps.
+- Reached the target autonomously.
+
+---
+
+# Demo Video
+
+🎥 **Watch the demo here:**
+
+PASTE_YOUR_YOUTUBE_LINK_HERE
+
+---
+
+# Documentation
+
+Additional setup instructions are available in:
+
+`docs/setup.md`
