@@ -99,7 +99,7 @@ The Nova Carter robot successfully:
 
 🎥 **Watch the demo here:**
 
-(Navigation Demo)[https://youtu.be/j2UMK8u56Jo?si=4sVbEGlk-cCH1aLM]
+[![Navigation Demo](https://img.youtube.com/vi/j2UMK8u56Jo/maxresdefault.jpg)](https://youtu.be/j2UMK8u56Jo)
 
 ---
 
